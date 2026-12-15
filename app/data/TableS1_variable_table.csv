@@ -1,0 +1,48 @@
+Variable,Definition,Unit,Geography,Vintage,Source,N (of 304),Use
+Outcomes,,,,,,,
+Subjective well-being (SWB),"Mean of the answered items among six (no minimum): satisfaction with standard of living, health and life achievements; feeling safe; feeling accepted in the community; confidence in future financial security",1-5 scale,Respondent,2019,Survey; items adapted from the Personal Wellbeing Index,304,Outcome
+Neighborhood social connectedness (NSC),"Mean of the answered items among four (no minimum): belonging in the neighborhood, trust in neighbors, exchanging favors with neighbors, frequent contact with neighbors of a different race or ethnicity",1-5 scale,Respondent,2019,Survey,304,Outcome
+Single-item neighborhood belonging,Single item: 'I feel like I belong in this neighborhood' (first NSC item),1-5 scale,Respondent,2019,Survey,303,Sensitivity outcome (Table S9)
+Individual characteristics,,,,,,,
+Age,Survey year (2019) minus year of birth,years,Respondent,2019,Survey,304,"Control, all models"
+Number of children,Number of children (six or more recorded as six),count,Respondent,2019,Survey,304,"Control, all models"
+Household income,Household income band,ordinal code,Respondent,2019,Survey,304,"Control, all models"
+Education,Highest level of education,ordinal code,Respondent,2019,Survey,304,"Control, all models"
+English proficiency,Self-rated English-speaking proficiency,ordinal code,Respondent,2019,Survey,304,"Control, all models"
+Years in Denver metro,Time lived in the Denver metropolitan area,ordinal band,Respondent,2019,Survey,304,"Control, all models"
+Years in neighborhood,Time lived in the current neighborhood,ordinal band,Respondent,2019,Survey,304,"Control, all models"
+Female,Gender: female,0/1,Respondent,2019,Survey,304,"Control, all models"
+Married,Married (reference: never married),0/1,Respondent,2019,Survey,304,"Control, all models"
+Previously married,"Separated, divorced or widowed (reference: never married)",0/1,Respondent,2019,Survey,304,"Control, all models"
+Hispanic,Hispanic or Latino origin,0/1,Respondent,2019,Survey,304,"Control, all models"
+Race: White,Race: White (reference: all other races),0/1,Respondent,2019,Survey,304,"Control, all models"
+Lawful permanent resident,Lawful permanent resident (reference: naturalized citizen),0/1,Respondent,2019,Survey,304,"Control, all models"
+No official status (undocumented),No official immigration status (reference: naturalized citizen),0/1,Respondent,2019,Survey,304,"Control, all models"
+"DACA, visa, refugee, or asylee","DACA, student or work visa, refugee or asylee (reference: naturalized citizen)",0/1,Respondent,2019,Survey,304,"Control, all models"
+Neighborhood demographics,,,,,,,
+Percent below poverty,Share of residents with an income-to-poverty ratio below 1.00 (ACS table C17002),%,Block group,2015-2019,American Community Survey 5-year estimates,304,"Control, all models"
+Percent foreign-born,Share of residents born outside the United States (ACS table B05012); not published below tract level,%,Tract,2015-2019,American Community Survey 5-year estimates,304,"Control, all models"
+Neighborhood SES index,"Mean of standardized median household income, median rent and median home value",index,Block group,2015-2019,American Community Survey 5-year estimates,304,"Control, all models"
+Percent non-Hispanic white,Non-Hispanic white residents as a share of the total population (ACS table B03002),%,Block group,2015-2019,American Community Survey 5-year estimates,304,"Control, all models"
+Residential racial-ethnic diversity,Probability that two residents drawn at random differ in race or ethnicity,"index, 0-1",Tract,2020 Census,"Xu et al. (2024), doi:10.1038/s41597-024-03490-y",304,Sensitivity: added to the controls (Tables S7-S8)
+"Built environment domain 1: Density, location and urban form",,,,,,,
+Population density,Residents divided by block-group land area,persons/sq km,Block group,2015-2019,American Community Survey 5-year estimates,304,Main models
+Multifamily housing share,Housing units in structures of two or more units as a share of all units (ACS table B25024),% of units,Block group,2015-2019,American Community Survey 5-year estimates,304,Main models; domain representative in the one-measure-per-domain model
+EPA National Walkability Index,"EPA National Walkability Index, a block-group composite of street-network, land-use-mix, transit-proximity and employment-mix indicators","index, 1-20",Block group,2021,U.S. EPA National Walkability Index,304,Main models
+Distance to nearest urban center,Straight-line distance to the boundary of the nearest regionally designated urban center; 0 for residences inside one,m,Residence,2019,Denver Regional Council of Governments (DRCOG) urban centers,304,Main models
+Distance to downtown Denver,"Straight-line distance from the geocoded residence to central Denver (39.7392 N, 104.9903 W)",km,Residence,2019,Computed from geocoded coordinates,304,Sensitivity: added to the density domain (Tables S7-S8)
+Built environment domain 2: Transportation infrastructure,,,,,,,
+Sidewalk density,Sidewalk centerline length within the 800 m buffer divided by buffer area,m/sq km,800 m buffer,2022,DRCOG planimetric sidewalk centerlines,304,Main models; domain representative in the one-measure-per-domain model
+Bicycle facility density,Bicycle facility length within the 800 m buffer divided by buffer area,m/sq km,800 m buffer,2023,DRCOG bicycle facility inventory,304,Main models
+Rail station within 800 m,At least one RTD light-rail or commuter-rail station open by 31 December 2019 within 800 m of the residence,0/1,800 m of residence,Stations open by 2019,Regional Transportation District (RTD) rail station layer (RTD Open Data); opening dates from the published list of RTD rail stations,304,Main models
+Distance to nearest rail station,Straight-line distance to the nearest RTD rail station open by 31 December 2019,km,Residence,Stations open by 2019,RTD rail station layer (RTD Open Data),304,Sensitivity: replaces the 800 m rail indicator (Tables S7-S8)
+Built environment domain 3: Green space,,,,,,,
+Park acreage within 800 m,Total park area within a half-mile (804.7 m) of the residence,acres,Half-mile buffer,2024,DRCOG parks and open space,304,Main models; domain representative in the one-measure-per-domain model
+Distance to nearest park,Straight-line distance from the residence to the nearest park polygon,m,Residence,2024,DRCOG parks and open space,304,Main models
+Tree canopy land cover,Share of the 800 m buffer classified as tree canopy,share of buffer,800 m buffer,2020,DRCOG regional land cover,304,Main models
+Built environment domain 4: Safety and environmental quality,,,,,,,
+Crash density,All reported crashes within the 800 m buffer divided by buffer area,crashes/sq km,800 m buffer,2019,DRCOG regional crash records,304,Main models
+Impervious surface,Share of the 800 m buffer classified as impervious surface,share of buffer,800 m buffer,2020,DRCOG regional land cover,304,Main models; domain representative in the one-measure-per-domain model
+Fine particle pollution (PM2.5),Modelled annual mean fine particulate (PM2.5) concentration; joined to the 2020 block group containing the residence,micrograms/cu m,2020 block group,2022,Colorado EnviroScreen 2.0,304,Main models
+Superfund (NPL) site proximity,Proximity index rising with the number of National Priorities List (Superfund) sites nearby and falling with distance; not a distance. Joined to the 2020 block group containing the residence,index,2020 block group,2022,Colorado EnviroScreen 2.0,304,Main models
+Pedestrian crash density,Crashes involving a pedestrian within the 800 m buffer divided by buffer area,crashes/sq km,800 m buffer,2019,DRCOG regional crash records,304,Sensitivity: replaces crash density (Tables S7-S8)

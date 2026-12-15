@@ -1,0 +1,21 @@
+# Files the app reads. None contains a respondent row.
+- geo.rds
+- results_bootstrap.csv
+- results_buffer_sensitivity.csv
+- results_coefficients.csv
+- results_domain_pca.csv
+- results_model_fit.csv
+- results_nsc_item_check_fit.csv
+- results_nsc_item_check.csv
+- results_region_of_origin_notes.csv
+- results_region_of_origin.csv
+- results_robust_mm.csv
+- results_standard_errors.csv
+- results_summary.csv
+- results_urban_center_bands.csv
+- results_urban_center_summary.csv
+- results_vif.csv
+- Table2_sample_characteristics.csv
+- TableS1_variable_table.csv
+- TableS15_minimum_items.csv
+- TableS2_neighborhood_descriptives.csv

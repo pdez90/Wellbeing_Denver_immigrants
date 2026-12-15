@@ -1,0 +1,27 @@
+Predictor,"SWB, all answered items (n = 304)","SWB, at least half (n = 302)","NSC, all answered items (n = 304)","NSC, at least half (n = 302)"
+"Density, location and urban form",,,,
+Population density,-0.034 (0.079),-0.039 (0.079),-0.079 (0.075),-0.085 (0.075)
+Multifamily housing share,-0.008 (0.088),0.003 (0.088),-0.019 (0.084),-0.014 (0.084)
+EPA National Walkability Index,0.103 (0.079),0.108 (0.079),0.056 (0.075),0.060 (0.075)
+Distance to nearest urban center,0.109 (0.077),0.106 (0.076),0.272*** (0.073),0.270*** (0.073)
+Transportation infrastructure,,,,
+Sidewalk density,0.167* (0.084),0.183* (0.084),0.066 (0.079),0.073 (0.080)
+Bicycle facility density,0.111+ (0.067),0.104 (0.067),0.051 (0.064),0.045 (0.064)
+Rail station within 800 m,0.027 (0.241),0.002 (0.240),0.418+ (0.228),0.406+ (0.229)
+Green space,,,,
+Park acreage within 800 m,0.151* (0.076),0.164* (0.076),0.137+ (0.072),0.143* (0.072)
+Distance to nearest park,0.076 (0.071),0.087 (0.071),0.090 (0.067),0.098 (0.068)
+Tree canopy land cover,-0.061 (0.092),-0.068 (0.092),0.156+ (0.087),0.151+ (0.087)
+Safety and environmental quality,,,,
+Crash density,-0.049 (0.087),-0.048 (0.087),-0.037 (0.083),-0.034 (0.083)
+Impervious surface,-0.020 (0.099),-0.026 (0.099),0.078 (0.094),0.075 (0.094)
+Fine particle pollution (PM2.5),0.094 (0.072),0.094 (0.072),0.065 (0.069),0.077 (0.069)
+Superfund (NPL) site proximity,-0.065 (0.072),-0.072 (0.072),0.164* (0.069),0.161* (0.069)
+Neighborhood demographic controls,,,,
+Percent below poverty,0.016 (0.076),0.012 (0.075),0.217** (0.072),0.219** (0.072)
+Percent foreign-born,-0.118 (0.100),-0.109 (0.099),0.141 (0.095),0.142 (0.095)
+Neighborhood SES index,-0.138 (0.094),-0.150 (0.093),0.004 (0.089),-0.001 (0.089)
+Percent non-Hispanic white,0.106 (0.117),0.108 (0.117),0.289** (0.111),0.291** (0.111)
+Observations,304,302,304,302
+Adjusted R²,0.062,0.068,0.156,0.155
+"Adjusted R², controls only",0.013,0.014,0.089,0.090

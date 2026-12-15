@@ -1,0 +1,68 @@
+Characteristic,Analytic sample (n = 304),All survey respondents (n = 381),Respondents with data (of 381)
+"A. Outcomes (1-5 scales), mean (SD)",,,
+"Subjective well-being, six-item mean (alpha = 0.90 in the analytic sample)",3.78 (0.92),3.75 (0.94),368
+    Satisfied with standard of living,3.73 (1.19),3.71 (1.19),366
+    Satisfied with health,3.85 (1.09),3.79 (1.12),361
+    Satisfied with what one is achieving in life,3.85 (1.09),3.81 (1.09),362
+    Feels safe,3.97 (1.05),3.91 (1.09),349
+    Feels accepted in the community,3.86 (1.07),3.85 (1.09),356
+    Confident about future financial security,3.50 (1.19),3.48 (1.20),354
+"Neighborhood social connectedness, four-item mean (alpha = 0.79 in the analytic sample)",3.29 (0.99),3.31 (1.01),370
+    Feels a sense of belonging to the neighborhood,3.77 (1.15),3.79 (1.16),368
+    Trusts people in the neighborhood,3.44 (1.16),3.45 (1.17),365
+    Borrows or exchanges favors with neighbors,2.80 (1.42),2.84 (1.43),363
+    Has frequent contact with neighbors of a different race or ethnicity,3.16 (1.33),3.18 (1.35),364
+B. Individual characteristics,,,
+"Age in 2019 (years), mean (SD)",38.4 (10.6),38.7 (10.5),363
+"Number of children, mean (SD)",1.96 (1.59),2.05 (1.62),377
+"Female, n (%)",209 (68.8%),255 (68.5%),372
+"Marital status, n (%)",,,371
+"    Single, never married",67 (22.0%),81 (21.8%),
+    Married,198 (65.1%),240 (64.7%),
+    Separated,12 (3.9%),16 (4.3%),
+    Divorced,22 (7.2%),26 (7.0%),
+    Widowed,5 (1.6%),8 (2.2%),
+"Hispanic, n (%)",214 (70.4%),262 (70.4%),372
+"Race, n (%)",,,366
+    African American,19 (6.3%),31 (8.5%),
+    Asian,20 (6.6%),20 (5.5%),
+    White,257 (84.5%),304 (83.1%),
+"    Other (including Native American and Pacific Islander, Filipino or Hawaiian)",8 (2.6%),11 (3.0%),
+"Immigration status, n (%)",,,367
+    Naturalized citizen,72 (23.7%),89 (24.3%),
+    Lawful permanent resident (green card),90 (29.6%),111 (30.2%),
+    No official status (undocumented),78 (25.7%),92 (25.1%),
+    DACA,12 (3.9%),13 (3.5%),
+    Student visa,9 (3.0%),10 (2.7%),
+    Refugee,9 (3.0%),17 (4.6%),
+    Asylee,5 (1.6%),5 (1.4%),
+    Work visa,29 (9.5%),30 (8.2%),
+"Household income band (code 0-11), mean (SD)",3.14 (2.77),3.06 (2.73),370
+"Education level (code 0-7), mean (SD)",2.96 (2.42),2.81 (2.35),377
+"English-speaking proficiency (code 1-5), mean (SD)",3.56 (1.35),3.50 (1.35),375
+"Time lived in the Denver metro area, band (code 0-3), mean (SD)",1.96 (1.01),1.98 (1.01),374
+"Time lived in the current neighborhood, band (code 0-3), mean (SD)",1.39 (1.04),1.39 (1.02),374
+"C. Neighborhood demographic controls, mean (SD)",,,
+Percent below poverty,15.1 (12.0),15.8 (12.2),356
+Percent foreign-born,21.9 (10.6),22.1 (10.6),356
+Neighborhood SES index,0.03 (0.81),0.02 (0.90),355
+Percent non-Hispanic white,41.5 (24.9),40.8 (25.0),356
+"D. Neighborhood built environment measures in the main models, mean (SD)",,,
+"  Density, location and urban form",,,
+    Population density,"2,908 (1,945)","2,978 (1,955)",356
+    Multifamily housing share,37.4 (32.9),38.4 (32.8),356
+    EPA National Walkability Index,13.84 (2.69),13.93 (2.67),358
+    Distance to nearest urban center,"1,210 (1,143)","1,265 (1,270)",358
+  Transportation infrastructure,,,
+    Sidewalk density,"22,426 (6,944)","22,527 (7,021)",358
+    Bicycle facility density,"1,675 (1,058)","1,717 (1,044)",358
+"    Rail station within 800 m, n (%)",33 (10.9%),36 (10.1%),358
+  Green space,,,
+    Park acreage within 800 m,41.7 (43.5),43.6 (46.1),358
+    Distance to nearest park,235 (185),229 (183),358
+    Tree canopy land cover,0.120 (0.062),0.122 (0.062),358
+  Safety and environmental quality,,,
+    Crash density,78.0 (57.8),76.8 (56.3),358
+    Impervious surface,0.43 (0.11),0.43 (0.11),358
+    Fine particle pollution (PM2.5),9.10 (0.35),9.09 (0.35),356
+    Superfund (NPL) site proximity,1.65 (3.18),1.67 (3.19),356

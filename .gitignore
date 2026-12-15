@@ -1,0 +1,54 @@
+# ---------------------------------------------------------------------------
+# No data is tracked in this repository. The survey contains approximate
+# residential locations and is not publicly redistributable; the third-party
+# spatial datasets are large and separately licensed. See DATA_MANIFEST.md.
+# ---------------------------------------------------------------------------
+data/
+*.csv
+*.xlsx
+*.xls
+*.shp
+*.shx
+*.dbf
+*.prj
+*.sbn
+*.sbx
+*.cpg
+*.gdb/
+*.tif
+*.tif.ovr
+*.gpkg
+*.geojson
+*.rda
+*.rds
+*.zip
+
+# Outputs
+*.docx
+*.html
+*.png
+*.pdf
+*.txt
+results_tables/
+figures/
+sessionInfo.txt
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+renv/
+
+# macOS
+.DS_Store
+
+# The package lockfile is tracked
+!renv.lock
+
+# The explorer's inputs are aggregates only (written by app/prepare_app_data.R)
+# and are deployed from the repository
+!app/data/
+!app/data/**
+!app/www/
+!app/www/**

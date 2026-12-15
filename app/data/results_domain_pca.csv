@@ -1,0 +1,15 @@
+domain,term,label,loading,var_explained,representative
+density_location,pop_density_z,Population density,0.48262498591267367,0.41775,FALSE
+density_location,pct_multifamily_z,Multifamily housing share,0.616130992942366,0.41775,TRUE
+density_location,walk_nat_walk_ind_z,EPA National Walkability Index,0.472803121253954,0.41775,FALSE
+density_location,urban_center_nearest_dist_m_z,Distance to nearest urban center,-0.40486161961979666,0.41775,FALSE
+transport_infra,sidewalk_density_800_z,Sidewalk density,0.7107441585389753,0.42468,TRUE
+transport_infra,bike_facility_density_800_z,Bicycle facility density,0.388612111883031,0.42468,FALSE
+transport_infra,rail_station_800,Rail station within 800 m,-0.5863645347397259,0.42468,FALSE
+green_space,park_acres_half_mile_z,Park acreage within 800 m,0.6827242800283359,0.48548,TRUE
+green_space,park_nearest_dist_m_z,Distance to nearest park,-0.6397460638568869,0.48548,FALSE
+green_space,lc_800m_tree_canopy_z,Tree canopy land cover,-0.3530050017201036,0.48548,FALSE
+safety_env,crash_density_800_z,Crash density,0.5741051674330658,0.37135,FALSE
+safety_env,lc_800m_impervious_surfaces_z,Impervious surface,0.6764487263850286,0.37135,TRUE
+safety_env,env_pm25_z,Fine particle pollution (PM2.5),-0.39019427158800696,0.37135,FALSE
+safety_env,env_npl_proximity_z,Superfund (NPL) site proximity,-0.2461073093563616,0.37135,FALSE

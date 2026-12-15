@@ -1,0 +1,167 @@
+model,term,label,vif
+swb:full,age,Age,1.6994109749281705
+swb:full,children,Number of children,2.1026647262116414
+swb:full,income_hh,Household income,1.7955305186958535
+swb:full,edu_level,Education,2.5158311847543096
+swb:full,engl_speak,English proficiency,1.9774660861486981
+swb:full,time_live_denver,Years in Denver metro,2.045598346735185
+swb:full,time_live_hood,Years in neighborhood,1.983861501515289
+swb:full,ind_female,Female,1.1455296864764635
+swb:full,ind_married,Married,2.1032429421694494
+swb:full,ind_prev_married,Previously married,1.9712866473078716
+swb:full,ind_hispanic,Hispanic,1.9371772523095878
+swb:full,ind_race_white,Race: White,1.8151396317152617
+swb:full,ind_lpr,Lawful permanent resident,2.0362505310068792
+swb:full,ind_undocumented,No official status (undocumented),2.494590259552685
+swb:full,ind_imm_other,"DACA, visa, refugee, or asylee",2.0137373846479445
+swb:full,pct_poverty_z,Percent below poverty,1.84325517772127
+swb:full,pct_non_native_z,Percent foreign-born,3.2329553639333293
+swb:full,neighborhood_ses_index_z,Neighborhood SES index,2.834198670184417
+swb:full,pct_nh_white_z,Percent non-Hispanic white,4.420840974204711
+swb:full,pop_density_z,Population density,2.001229867373094
+swb:full,pct_multifamily_z,Multifamily housing share,2.5287019570277653
+swb:full,walk_nat_walk_ind_z,EPA National Walkability Index,2.0003848092533434
+swb:full,urban_center_nearest_dist_m_z,Distance to nearest urban center,1.902122510202535
+swb:full,sidewalk_density_800_z,Sidewalk density,2.264464384104415
+swb:full,bike_facility_density_800_z,Bicycle facility density,1.4590335879267782
+swb:full,rail_station_800,Rail station within 800 m,1.8192698879627056
+swb:full,park_acres_half_mile_z,Park acreage within 800 m,1.8554702869823834
+swb:full,park_nearest_dist_m_z,Distance to nearest park,1.623001766655258
+swb:full,lc_800m_tree_canopy_z,Tree canopy land cover,2.709441371341619
+swb:full,crash_density_800_z,Crash density,2.4507489568812546
+swb:full,lc_800m_impervious_surfaces_z,Impervious surface,3.159231404725164
+swb:full,env_pm25_z,Fine particle pollution (PM2.5),1.685823916875035
+swb:full,env_npl_proximity_z,Superfund (NPL) site proximity,1.6874050314780482
+nsc:full,age,Age,1.699410974928171
+nsc:full,children,Number of children,2.102664726211638
+nsc:full,income_hh,Household income,1.7955305186958506
+nsc:full,edu_level,Education,2.51583118475431
+nsc:full,engl_speak,English proficiency,1.9774660861486986
+nsc:full,time_live_denver,Years in Denver metro,2.0455983467351815
+nsc:full,time_live_hood,Years in neighborhood,1.9838615015152856
+nsc:full,ind_female,Female,1.1455296864764617
+nsc:full,ind_married,Married,2.103242942169454
+nsc:full,ind_prev_married,Previously married,1.9712866473078685
+nsc:full,ind_hispanic,Hispanic,1.9371772523095845
+nsc:full,ind_race_white,Race: White,1.815139631715262
+nsc:full,ind_lpr,Lawful permanent resident,2.0362505310068837
+nsc:full,ind_undocumented,No official status (undocumented),2.4945902595526857
+nsc:full,ind_imm_other,"DACA, visa, refugee, or asylee",2.0137373846479485
+nsc:full,pct_poverty_z,Percent below poverty,1.8432551777212671
+nsc:full,pct_non_native_z,Percent foreign-born,3.232955363933324
+nsc:full,neighborhood_ses_index_z,Neighborhood SES index,2.834198670184417
+nsc:full,pct_nh_white_z,Percent non-Hispanic white,4.4208409742047206
+nsc:full,pop_density_z,Population density,2.001229867373098
+nsc:full,pct_multifamily_z,Multifamily housing share,2.5287019570277613
+nsc:full,walk_nat_walk_ind_z,EPA National Walkability Index,2.000384809253344
+nsc:full,urban_center_nearest_dist_m_z,Distance to nearest urban center,1.9021225102025352
+nsc:full,sidewalk_density_800_z,Sidewalk density,2.264464384104415
+nsc:full,bike_facility_density_800_z,Bicycle facility density,1.4590335879267784
+nsc:full,rail_station_800,Rail station within 800 m,1.8192698879627058
+nsc:full,park_acres_half_mile_z,Park acreage within 800 m,1.8554702869823805
+nsc:full,park_nearest_dist_m_z,Distance to nearest park,1.6230017666552554
+nsc:full,lc_800m_tree_canopy_z,Tree canopy land cover,2.709441371341615
+nsc:full,crash_density_800_z,Crash density,2.4507489568812506
+nsc:full,lc_800m_impervious_surfaces_z,Impervious surface,3.15923140472517
+nsc:full,env_pm25_z,Fine particle pollution (PM2.5),1.6858239168750355
+nsc:full,env_npl_proximity_z,Superfund (NPL) site proximity,1.6874050314780484
+swb:full_with_downtown,age,Age,1.700950775202679
+swb:full_with_downtown,children,Number of children,2.1029856136878737
+swb:full_with_downtown,income_hh,Household income,1.8949201239435218
+swb:full_with_downtown,edu_level,Education,2.5173756581670377
+swb:full_with_downtown,engl_speak,English proficiency,1.978004241929713
+swb:full_with_downtown,time_live_denver,Years in Denver metro,2.0473675034812278
+swb:full_with_downtown,time_live_hood,Years in neighborhood,2.012351446515593
+swb:full_with_downtown,ind_female,Female,1.1455822781209497
+swb:full_with_downtown,ind_married,Married,2.103385761090253
+swb:full_with_downtown,ind_prev_married,Previously married,1.9872492626497602
+swb:full_with_downtown,ind_hispanic,Hispanic,1.950329175351599
+swb:full_with_downtown,ind_race_white,Race: White,1.8264246239295046
+swb:full_with_downtown,ind_lpr,Lawful permanent resident,2.0367559175237107
+swb:full_with_downtown,ind_undocumented,No official status (undocumented),2.5022310852526455
+swb:full_with_downtown,ind_imm_other,"DACA, visa, refugee, or asylee",2.0401184316682537
+swb:full_with_downtown,pct_poverty_z,Percent below poverty,1.8854211584875846
+swb:full_with_downtown,pct_non_native_z,Percent foreign-born,3.260807117109428
+swb:full_with_downtown,neighborhood_ses_index_z,Neighborhood SES index,2.854248252625947
+swb:full_with_downtown,pct_nh_white_z,Percent non-Hispanic white,4.427310301629344
+swb:full_with_downtown,pop_density_z,Population density,2.00476827136015
+swb:full_with_downtown,pct_multifamily_z,Multifamily housing share,2.538978284957261
+swb:full_with_downtown,walk_nat_walk_ind_z,EPA National Walkability Index,2.1022505341393765
+swb:full_with_downtown,urban_center_nearest_dist_m_z,Distance to nearest urban center,2.1668012514683554
+swb:full_with_downtown,sidewalk_density_800_z,Sidewalk density,2.268694506839058
+swb:full_with_downtown,bike_facility_density_800_z,Bicycle facility density,1.464812460767194
+swb:full_with_downtown,rail_station_800,Rail station within 800 m,1.9572666466787716
+swb:full_with_downtown,park_acres_half_mile_z,Park acreage within 800 m,1.8763894088391415
+swb:full_with_downtown,park_nearest_dist_m_z,Distance to nearest park,1.63474414840894
+swb:full_with_downtown,lc_800m_tree_canopy_z,Tree canopy land cover,2.963469692208298
+swb:full_with_downtown,crash_density_800_z,Crash density,2.6603989556564276
+swb:full_with_downtown,lc_800m_impervious_surfaces_z,Impervious surface,3.174747519340072
+swb:full_with_downtown,env_pm25_z,Fine particle pollution (PM2.5),1.9138949445193514
+swb:full_with_downtown,env_npl_proximity_z,Superfund (NPL) site proximity,1.9575268151740401
+swb:full_with_downtown,dist_downtown_km_z,Distance to downtown Denver,3.3702893102048037
+swb:full_ped_crash,age,Age,1.6789776228560092
+swb:full_ped_crash,children,Number of children,2.1035684399314545
+swb:full_ped_crash,income_hh,Household income,1.79296280006993
+swb:full_ped_crash,edu_level,Education,2.522783190289262
+swb:full_ped_crash,engl_speak,English proficiency,1.9699371426340961
+swb:full_ped_crash,time_live_denver,Years in Denver metro,2.044985120611186
+swb:full_ped_crash,time_live_hood,Years in neighborhood,1.9984588652901396
+swb:full_ped_crash,ind_female,Female,1.1531599784418973
+swb:full_ped_crash,ind_married,Married,2.1049935918716565
+swb:full_ped_crash,ind_prev_married,Previously married,1.9754671603261065
+swb:full_ped_crash,ind_hispanic,Hispanic,1.9393701366186036
+swb:full_ped_crash,ind_race_white,Race: White,1.851495401132799
+swb:full_ped_crash,ind_lpr,Lawful permanent resident,2.0328345724920998
+swb:full_ped_crash,ind_undocumented,No official status (undocumented),2.481853499400963
+swb:full_ped_crash,ind_imm_other,"DACA, visa, refugee, or asylee",1.9739008716091624
+swb:full_ped_crash,pct_poverty_z,Percent below poverty,1.845699820861855
+swb:full_ped_crash,pct_non_native_z,Percent foreign-born,3.2427038763706517
+swb:full_ped_crash,neighborhood_ses_index_z,Neighborhood SES index,2.811684179922392
+swb:full_ped_crash,pct_nh_white_z,Percent non-Hispanic white,4.418775125296355
+swb:full_ped_crash,pop_density_z,Population density,2.0736396881719013
+swb:full_ped_crash,pct_multifamily_z,Multifamily housing share,2.5892290710432766
+swb:full_ped_crash,walk_nat_walk_ind_z,EPA National Walkability Index,2.003142140090988
+swb:full_ped_crash,urban_center_nearest_dist_m_z,Distance to nearest urban center,1.8375288275367043
+swb:full_ped_crash,sidewalk_density_800_z,Sidewalk density,2.276004099821357
+swb:full_ped_crash,bike_facility_density_800_z,Bicycle facility density,1.4584213010293632
+swb:full_ped_crash,rail_station_800,Rail station within 800 m,1.6499052701822061
+swb:full_ped_crash,park_acres_half_mile_z,Park acreage within 800 m,1.8565627412603654
+swb:full_ped_crash,park_nearest_dist_m_z,Distance to nearest park,1.5527532898963712
+swb:full_ped_crash,lc_800m_tree_canopy_z,Tree canopy land cover,2.7478714708782572
+swb:full_ped_crash,ped_crash_density_800_z,Pedestrian crash density,2.022306180005918
+swb:full_ped_crash,lc_800m_impervious_surfaces_z,Impervious surface,3.066201933937581
+swb:full_ped_crash,env_pm25_z,Fine particle pollution (PM2.5),1.700795390326171
+swb:full_ped_crash,env_npl_proximity_z,Superfund (NPL) site proximity,1.598105220507934
+swb:full_rail_dist,age,Age,1.7006952058661353
+swb:full_rail_dist,children,Number of children,2.1026829358275982
+swb:full_rail_dist,income_hh,Household income,1.7935288055928365
+swb:full_rail_dist,edu_level,Education,2.5238986360661237
+swb:full_rail_dist,engl_speak,English proficiency,1.9710979685862837
+swb:full_rail_dist,time_live_denver,Years in Denver metro,2.0473655646385724
+swb:full_rail_dist,time_live_hood,Years in neighborhood,1.9782064991571644
+swb:full_rail_dist,ind_female,Female,1.1421325183363715
+swb:full_rail_dist,ind_married,Married,2.100899608023588
+swb:full_rail_dist,ind_prev_married,Previously married,1.9717887944742547
+swb:full_rail_dist,ind_hispanic,Hispanic,1.9370858548927279
+swb:full_rail_dist,ind_race_white,Race: White,1.8116940665399768
+swb:full_rail_dist,ind_lpr,Lawful permanent resident,2.041751535231155
+swb:full_rail_dist,ind_undocumented,No official status (undocumented),2.4511125834288663
+swb:full_rail_dist,ind_imm_other,"DACA, visa, refugee, or asylee",2.0128197206636442
+swb:full_rail_dist,pct_poverty_z,Percent below poverty,1.842875387342524
+swb:full_rail_dist,pct_non_native_z,Percent foreign-born,3.2101979119139044
+swb:full_rail_dist,neighborhood_ses_index_z,Neighborhood SES index,2.8357612709653526
+swb:full_rail_dist,pct_nh_white_z,Percent non-Hispanic white,4.577385686074476
+swb:full_rail_dist,pop_density_z,Population density,1.980206859482555
+swb:full_rail_dist,pct_multifamily_z,Multifamily housing share,2.522470909149956
+swb:full_rail_dist,walk_nat_walk_ind_z,EPA National Walkability Index,2.053296915584891
+swb:full_rail_dist,urban_center_nearest_dist_m_z,Distance to nearest urban center,2.0684894547857886
+swb:full_rail_dist,sidewalk_density_800_z,Sidewalk density,2.254703782209498
+swb:full_rail_dist,bike_facility_density_800_z,Bicycle facility density,1.4569905569758175
+swb:full_rail_dist,park_acres_half_mile_z,Park acreage within 800 m,1.8572627549257754
+swb:full_rail_dist,park_nearest_dist_m_z,Distance to nearest park,1.6229633911902588
+swb:full_rail_dist,lc_800m_tree_canopy_z,Tree canopy land cover,2.7360703601503995
+swb:full_rail_dist,crash_density_800_z,Crash density,2.173140273588563
+swb:full_rail_dist,lc_800m_impervious_surfaces_z,Impervious surface,3.0963493795606123
+swb:full_rail_dist,env_pm25_z,Fine particle pollution (PM2.5),1.8428479314724264
+swb:full_rail_dist,env_npl_proximity_z,Superfund (NPL) site proximity,1.6705563393718441
+swb:full_rail_dist,rail_station_nearest_km_z,Distance to nearest rail station,2.0430555184108976

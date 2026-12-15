@@ -1,0 +1,17 @@
+"quantity","value"
+"km_mean",1.2099969027682
+"km_sd",1.14264424819553
+"km_median",0.976095507580375
+"km_max",5.29535015455933
+"n_inside",49
+"n",304
+"beta_per_sd",0.271766401309269
+"sd_nsc_per_km",0.237839906636246
+"points_per_km",0.23581416976898
+"adj_r2_bands",0.154974836248075
+"adj_r2_linear",0.155940359929612
+"squared_term",-0.0292355983766041
+"squared_term_p",0.553577305733506
+"n_trimmed",4
+"beta_trimmed",0.271361633309977
+"beta_trimmed_p",0.000970821026419229

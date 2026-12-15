@@ -1,0 +1,28 @@
+Measure,Unit,N,Mean,SD,Median,Min,Max,Use
+Neighborhood demographics,,,,,,,,
+Percent below poverty,%,304,15.1,12.0,13.6,0.0,59.8,"Control, all models"
+Percent foreign-born,%,304,21.9,10.6,22.5,1.9,48.3,"Control, all models"
+Neighborhood SES index,index,304,0.03,0.81,-0.20,-1.38,3.84,"Control, all models"
+Percent non-Hispanic white,%,304,41.5,24.9,36.9,4.3,95.6,"Control, all models"
+Residential racial-ethnic diversity,"index, 0-1",304,0.50,0.16,0.53,0.16,0.76,Sensitivity: added to the controls (Tables S7-S8)
+"Built environment domain 1: Density, location and urban form",,,,,,,,
+Population density,persons/sq km,304,"2,908","1,945","2,775",29,"13,497",Main models
+Multifamily housing share,% of units,304,37.4,32.9,31.3,0.0,100.0,Main models; domain representative in the one-measure-per-domain model
+EPA National Walkability Index,"index, 1-20",304,13.84,2.69,14.17,4.33,19.17,Main models
+Distance to nearest urban center,m,304,"1,210","1,143",976,0,"5,295",Main models
+Distance to downtown Denver,km,304,10.74,5.68,9.41,0.62,26.34,Sensitivity: added to the density domain (Tables S7-S8)
+Built environment domain 2: Transportation infrastructure,,,,,,,,
+Sidewalk density,m/sq km,304,"22,426","6,944","22,911","2,993","35,111",Main models; domain representative in the one-measure-per-domain model
+Bicycle facility density,m/sq km,304,"1,675","1,058","1,420",0,"7,183",Main models
+Rail station within 800 m,0/1,304,0.11,0.31,0.00,0.00,1.00,Main models
+Distance to nearest rail station,km,304,2.90,2.26,2.62,0.11,16.11,Sensitivity: replaces the 800 m rail indicator (Tables S7-S8)
+Built environment domain 3: Green space,,,,,,,,
+Park acreage within 800 m,acres,304,41.7,43.5,24.8,0.0,298.9,Main models; domain representative in the one-measure-per-domain model
+Distance to nearest park,m,304,235,185,203,2,938,Main models
+Tree canopy land cover,share of buffer,304,0.120,0.062,0.119,0.002,0.317,Main models
+Built environment domain 4: Safety and environmental quality,,,,,,,,
+Crash density,crashes/sq km,304,78.0,57.8,64.4,2.5,388.9,Main models
+Impervious surface,share of buffer,304,0.43,0.11,0.43,0.10,0.72,Main models; domain representative in the one-measure-per-domain model
+Fine particle pollution (PM2.5),micrograms/cu m,304,9.10,0.35,9.14,7.50,9.97,Main models
+Superfund (NPL) site proximity,index,304,1.65,3.18,0.51,0.00,12.49,Main models
+Pedestrian crash density,crashes/sq km,304,2.89,3.77,1.49,0.00,27.85,Sensitivity: replaces crash density (Tables S7-S8)
